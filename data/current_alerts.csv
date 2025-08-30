@@ -1,0 +1,6 @@
+region,last_event_ts,alert_level,score
+Chennai,2025-08-03T01:10:00,NORMAL,0.0
+Delhi,2025-08-03T01:50:00,NORMAL,0.0
+Kolkata,2025-08-03T01:55:00,WATCH,0.45
+Mumbai,2025-08-03T01:45:00,NORMAL,0.0
+Pune,2025-08-03T01:40:00,NORMAL,0.0
